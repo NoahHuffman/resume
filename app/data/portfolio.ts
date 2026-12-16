@@ -278,6 +278,10 @@ export const careerHighlights = [
     label: "Waste companies running the Angular & AWS platform I build at ESG",
   },
   {
+    value: "37.5% team output",
+    label: "3.0× team average sprint velocity across 8 sprints on a 6-dev team",
+  },
+  {
     value: "Angular v13 → v21",
     label: "Led framework modernization to standalone components and signals",
   },

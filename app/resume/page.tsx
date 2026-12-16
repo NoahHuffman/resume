@@ -25,13 +25,23 @@ export default function ResumePage() {
         <Technologies />
       </ResumeSection>
       <ResumeSection id="highlights-heading" number="02" title="HIGHLIGHTS">
-        <ResumeCard label="Best Practices" title="Angular Upgrade">
-          <p>
-            Upgraded our Angular application from v13 to v21, adopting
-            standalone components, signals, and control flow. Instructed fellow
-            developers on best practices and modern syntax.
-          </p>
-        </ResumeCard>
+        <div className={styles["resume-page_highlights"]}>
+          <ResumeCard label="Best Practices" title="Angular Upgrade">
+            <p>
+              Upgraded our Angular application from v13 to v21, adopting
+              standalone components, signals, and control flow. Instructed
+              fellow developers on best practices and modern syntax.
+            </p>
+          </ResumeCard>
+          <ResumeCard label="Delivery Velocity" title="Sprint Performance">
+            <p>
+              Delivered 37.5% of total team story points (179 of 477) across 8
+              consecutive sprints on a 6-developer team, averaging 3.0&times;
+              team velocity (3.2&times; PTO-adjusted) and ranking #1 in 7 of 8
+              sprints.
+            </p>
+          </ResumeCard>
+        </div>
       </ResumeSection>
       <ResumeSection
         id="commendations-heading"
