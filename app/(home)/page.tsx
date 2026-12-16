@@ -22,9 +22,9 @@ export default function Home() {
             <p className={styles["hero_description"]}>
               I&apos;m Noah Huffman, a full-stack engineer at Environmental
               Solutions Group building Angular and AWS services for a fleet
-              platform used by 500+ waste companies. Outside of work, I design
-              and ship end-to-end mobile and web apps with React Native,
-              Next.js, Mapbox, and Supabase.
+              platform used by 500+ waste companies. Outside of work, I build
+              end-to-end mobile and web apps with React Native, Next.js, Mapbox,
+              and Supabase.
             </p>
             <div className={styles["hero_actions"]}>
               <Link href="/resume" className={styles["hero_primary"]}>
@@ -83,8 +83,7 @@ export default function Home() {
             PROJECTS
           </h2>
           <p className={styles["section_subtitle"]}>
-            Production apps and full-stack systems built from architecture to
-            deployment.
+            Personal, freelance, and full-stack projects built end to end.
           </p>
         </div>
         <div className={styles["projects-grid"]}>

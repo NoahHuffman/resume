@@ -288,7 +288,7 @@ export const careerHighlights = [
   {
     value: "Web, Mobile & Cloud",
     label:
-      "Shipped production apps across Next.js, React Native, AWS & Supabase",
+      "Built full-stack web & mobile apps with Next.js, React Native, AWS & Supabase",
   },
 ] as const;
 
