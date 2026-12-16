@@ -279,7 +279,7 @@ export const careerHighlights = [
   },
   {
     value: "37.5% team output",
-    label: "3.0× team average sprint velocity across 8 sprints on a 6-dev team",
+    label: "3.2× team velocity across 8 sprints on a 6-dev team",
   },
   {
     value: "Angular v13 → v21",
