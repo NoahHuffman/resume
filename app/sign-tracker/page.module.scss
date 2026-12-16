@@ -7,10 +7,41 @@
   display: grid;
   align-items: start;
   gap: 3rem;
-  padding-block: 4rem 5rem;
+  padding-block: 3rem 5rem;
 
   @include app-breakpoint-up(md) {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     gap: 4rem;
+    padding-block: 4rem 5rem;
+  }
+
+  &_back {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.375rem;
+    margin-bottom: 1.75rem;
+    color: $secondary-text;
+    font-size: 13px;
+    font-weight: 550;
+    text-decoration: none;
+
+    &:hover {
+      color: $ink;
+    }
+  }
+
+  &_list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin: 2rem 0 0;
+    padding-left: 1.25rem;
+    color: $muted;
+    font-size: 14px;
+    line-height: 1.65;
+
+    li::marker {
+      color: $accent-strong;
+    }
   }
 }
