@@ -58,4 +58,30 @@
     font-size: 11px;
     line-height: 1.2;
   }
+
+  &_nav {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+
+    @include app-breakpoint-up(sm) {
+      gap: 1.75rem;
+    }
+  }
+
+  &_link {
+    color: $secondary-text;
+    font-size: 13px;
+    font-weight: 550;
+    text-decoration: none;
+    transition: color 0.15s ease;
+
+    @include app-breakpoint-up(sm) {
+      font-size: 14px;
+    }
+
+    &:hover {
+      color: $ink;
+    }
+  }
 }

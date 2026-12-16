@@ -16,7 +16,7 @@ const geistMono = Geist_Mono({
 });
 
 const siteDescription =
-  "Noah Huffman is a full-stack software engineer in Chattanooga, TN. Angular, TypeScript, and AWS. Builds a fleet management platform used by 500+ waste companies.";
+  "Noah Huffman is a full-stack software engineer in Chattanooga, TN. Builds Angular & AWS fleet software used by 500+ waste companies, plus React Native, Next.js, Mapbox, and Supabase apps.";
 
 export const metadata: Metadata = {
   title: "Noah Huffman | Software Engineer",
