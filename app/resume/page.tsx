@@ -35,8 +35,8 @@ export default function ResumePage() {
           </ResumeCard>
           <ResumeCard label="Delivery Velocity" title="Sprint Performance">
             <p>
-              Delivered 37.5% of total team story points (179 of 477) across 8
-              consecutive sprints on a 6-developer team, averaging 3.2&times;
+              Delivered 38.2% of total team story points (184 of 482) across 8
+              consecutive sprints on a 6-developer team, averaging 3.3&times;
               team velocity and ranking #1 in 7 of 8 sprints.
             </p>
           </ResumeCard>
